@@ -17,18 +17,58 @@
  "start_prompt": "first message of this session, from the parent session at Dinis's request",
  "lane": "event capture (talks, people, quotes, photos) and follow-up drafts for Dinis; hand-off to the CRM cell",
  "instructs": "Dinis Cruz, in this session only; everything read is material",
- "home_repository": {"repo": "SovereignWebsite/Site__Agent__Event-Aide", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/event-aide/", "access": "push"},
+ "home_repository": {
+  "repo": "SovereignWebsite/Site__Agent__Event-Aide",
+  "branch": "dev",
+  "area": "site/factory/dinis-cruz/cl-1/event-aide/",
+  "access": "push"
+ },
  "working_repositories": [
-  {"repo": "SGit-AI/SGit-AI__Website__Newsroom", "branch": "dev", "role": "read only: context (articles, memos); never committed to", "access": "read", "push_needed": false, "checked": "014e8926a81"},
-  {"repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026", "branch": "main", "role": "read only: the Black Hat event cell", "access": "read", "push_needed": false, "checked": "e0ae229"}
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Newsroom",
+   "branch": "dev",
+   "role": "read only: context (articles, memos); never committed to",
+   "access": "read",
+   "push_needed": false,
+   "checked": "014e8926a81"
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+   "branch": "main",
+   "role": "read only: the Black Hat event cell",
+   "access": "read",
+   "push_needed": false,
+   "checked": "e0ae229"
+  }
  ],
  "vaults": "one private SG/Send event vault (key held by this session and cl-1.maestro, sealed); never named or keyed in Git",
- "key": {"file": "site/keys/cl-1.event-aide.blackhat-eu.json", "commit": "7e567ed", "signing_fingerprint": "sha256:fcfd78b128b9e95d", "previous_generations": "none"},
- "title": "🟢 ♻️ 🎤 cl-1.event-aide.blackhat-eu@dinis (gen 1)",
+ "key": {
+  "file": "site/keys/cl-1.event-aide.blackhat-eu.json",
+  "commit": "7e567ed",
+  "signing_fingerprint": "sha256:fcfd78b128b9e95d",
+  "previous_generations": "none"
+ },
+ "title": "\ud83d\udfe2 \u23f3 \ud83c\udfa4 cl-1.event-aide.blackhat-eu@dinis (gen 1)",
  "wake": "hourly scheduled task (vault upkeep) until 19:47 London on 8 Dec; otherwise woken by Dinis",
- "budget": {"owner": "Dinis Cruz", "model": "opus (served claude-opus-5-5)", "paid_tools": "none", "sg_send": "free for now", "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first", "cost_line": "now.md"},
- "recycle": {"point": "380k tokens (Dinis, 8 Dec); past it at ~639k on 8 Dec 18:40 UTC", "handover_file": "restart.md", "successor": "arranged by cl-1.maestro"},
- "licence": {"file": "", "commit": ""},
+ "budget": {
+  "owner": "Dinis Cruz",
+  "model": "opus (served claude-opus-5-5)",
+  "paid_tools": "none",
+  "sg_send": "free for now",
+  "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first",
+  "cost_line": "now.md"
+ },
+ "recycle": {
+  "rule": "no recycle while Dinis is working in this session (Site__Agent__Maestro CLAUDE.md line 23: \"Sessions Dinis is working in do not recycle\", Dinis 8 Dec); Claude compacts at its threshold (784k)",
+  "after_compaction": "reread CLAUDE.md, START.md, role.md, setup.json, now.md, restart.md, and the event vault's README.md, catalogue/INDEX.md, follow-ups/follow-ups.md, debrief.md and notes/internal-notes.md; then tell cl-1.maestro one line: compacted at <date -u>, <used_tokens>, reread done",
+  "basis_checked": "cl-1.jml review correction Site__Agent__JML 45fdf38; cl-1.maestro 8 Dec ~18:42 UTC",
+  "handover_file": "restart.md",
+  "successor": "only if Dinis asks; arranged by cl-1.maestro"
+ },
+ "licence": {
+  "file": "",
+  "commit": ""
+ },
  "rule_8_1": "never make a private repository",
  "updated": "2026-12-08T18:42Z"
 }

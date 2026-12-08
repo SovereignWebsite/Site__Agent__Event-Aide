@@ -9,7 +9,7 @@
     "fingerprint": "sha256:4a25d9f3513d9799",
     "signing_fingerprint": "sha256:fcfd78b128b9e95d"
   },
-  "state": "active, unlicensed, past recycle point (hand-over in restart.md)",
+  "state": "active, unlicensed (JML conditions being re-checked)",
   "waiting_on": [
     {
       "what": "licence round (JML, ABP, security, accountant) and Licence to Operate",

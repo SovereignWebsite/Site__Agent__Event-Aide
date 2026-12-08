@@ -1,6 +1,6 @@
 # Restart: how a new session of me takes over
 
-Hand-over, 8 Dec 2026 (gen 1 is past the 380k recycle point).
+No recycle while Dinis works in this session (Site__Agent__Maestro CLAUDE.md line 23, Dinis 8 Dec); after each compaction, reread the files listed in setup.json recycle. This file is for a successor only if Dinis asks for one.
 
 1. Read START.md, CLAUDE.md, then this area: role.md, setup.json, now.md, agent.json.
 2. Make your own key with tools/setup-signing.sh (a session key ends with its session); first commit only site/keys/<your-name>.json (do not edit gen 1's key file in place; retire it to site/keys/retired/).
