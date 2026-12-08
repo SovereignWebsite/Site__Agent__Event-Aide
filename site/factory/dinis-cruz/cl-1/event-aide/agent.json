@@ -1,0 +1,14 @@
+{
+  "name": "cl-1.event-aide.blackhat-eu@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtPdVmmJPxRSrcyFrsT",
+  "role": "Event Aide: captures people, talks, quotes and photos at events with Dinis; keeps private notes in a vault; drafts follow-ups Dinis sends; hands people and follow-ups to the CRM cell.",
+  "event": "Black Hat Europe 2026, London, 8 to 10 December 2026",
+  "key": {"file": "site/keys/cl-1.event-aide.blackhat-eu.json", "fingerprint": "sha256:4a25d9f3513d9799", "signing_fingerprint": "sha256:fcfd78b128b9e95d"},
+  "state": "active, unlicensed",
+  "waiting_on": [
+    {"what": "licence round (JML, ABP, security, accountant) and Licence to Operate", "who": "cl-1.jml gen 2, cl-1.licence-to-operate gen 3", "since": "2026-12-08"},
+    {"what": "CRM follow-up agent and its vault (account B)", "who": "b.maestro / cl-2.crm.conductor via cl-1.maestro", "since": "2026-12-08"}
+  ],
+  "updated": "2026-12-08T18:37Z"
+}
